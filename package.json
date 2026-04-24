@@ -1,0 +1,9 @@
+{
+  "name": "world-otsukare",
+  "version": "1.0.0",
+  "description": "世界同時おつかれ - App #52 of 100 Web Apps Challenge",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
